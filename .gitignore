@@ -1,0 +1,25 @@
+# Dependencies & Build Artifacts
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.tsbuildinfo
+*.local
+
+backend/target/
+backend/data/
+*.mv.db
+*.trace.db
+backend/.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

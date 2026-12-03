@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:listening_rooms_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+
+app:
+  jwt:
+    secret: ""
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: http://localhost:5173
+  admin:
+    bootstrap-key: test-admin-key
+  room:
+    default-max-members: 25
+    default-invite-expiration-hours: 24
+  storage:
+    upload-dir: ${java.io.tmpdir}/listening-rooms-test-uploads
